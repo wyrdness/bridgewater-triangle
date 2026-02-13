@@ -1,10 +1,8 @@
 {
-  "category": "LOCATION",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/bridgewater-triangle",
     "maintainers": [
       {
@@ -18,393 +16,111 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "bridgewater-triangle",
     "name": "Bridgewater Triangle",
-    "aliases": [
-      {
-        "name": "Massachusetts Triangle",
-        "region": "Massachusetts, USA"
-      }
-    ],
+    "aliases": [],
     "category": "LOCATION",
-    "subcategory": "Anomaly Zone",
+    "subcategory": "Paranormal Hotspot",
     "tags": [
-      "paranormal-hotspot",
-      "ufo",
-      "cryptid",
-      "ghost-lights",
-      "sacred-land",
-      "massachusetts",
-      "anomaly-zone"
+      "folklore",
+      "mythology"
     ],
-    "status": "active",
+    "status": "documented",
     "description": {
-      "summary": "A ~200 square mile area in southeastern Massachusetts known as a paranormal hotspot with reports of UFOs, cryptids, ghost lights, cattle mutilations, and other anomalous phenomena.",
-      "full": "The Bridgewater Triangle is an area of approximately 200 square miles in southeastern Massachusetts, bounded roughly by Abington, Freetown, and Rehoboth. Coined by cryptozoologist Loren Coleman in the 1970s, this region has been the site of numerous reports of paranormal activity including UFO sightings, cryptid encounters (Bigfoot, thunderbirds), mysterious lights, cattle mutilations, phantom vehicles, and alleged cult activity. The area includes Hockomock Swamp (known to the Wampanoag as the 'Place of Spirits'), Freetown-Fall River State Forest, and various sites connected to Native American history and colonial conflicts. Theories range from paranormal vortexes and sacred land energies to psychological factors and confirmation bias."
+      "summary": "The Bridgewater Triangle is an area of approximately 200 square miles in southeastern Massachusetts, bounded roughly by the towns of Abington, Freetown, and Rehoboth.",
+      "full": "The Bridgewater Triangle is an area of approximately 200 square miles in southeastern Massachusetts, bounded roughly by the towns of Abington, Freetown, and Rehoboth. Coined by cryptozoologist Loren Coleman in the 1970s, this region has been the site of numerous reports of paranormal activity. Reported phenomena include UFO sightings, cryptid encounters (Bigfoot, thunderbirds, giant snakes), mysterious lights, cattle mutilations, phantom vehicles (trucks and helicopters), and alleged cult activity. The area encompasses Hockomock Swamp—known to the Wampanoag people as the \\\"Place of Spirits\\\"—Freetown-Fall River State Forest, and various sites connected to Native American history and colonial conflicts including King Philip's War. Theories to explain the concentration of reports range from paranormal vortexes and sacred land energies to more mundane explanations like confirmation bias, media amplification, and misidentification of natural phenomena."
     },
     "etymology": {
-      "origin": "Coined by cryptozoologist Loren Coleman in the 1970s, deliberately echoing the Bermuda Triangle.",
-      "meaning": "Named after Bridgewater, one of the towns in the area, combined with 'triangle' to suggest a bounded anomalous zone",
-      "first_use": "1970s"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
       "category": "LOCATION",
-      "type": "Anomaly Zone",
-      "subtype": "Paranormal Hotspot",
-      "variant": "Multi-phenomenon region"
+      "type": "Paranormal Hotspot",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "bermuda-triangle",
-        "name": "Bermuda Triangle",
-        "relationship": "similar",
-        "description": "Another famous anomalous geographic region"
-      },
-      {
-        "id": "skinwalker-ranch",
-        "name": "Skinwalker Ranch",
-        "relationship": "similar",
-        "description": "Paranormal hotspot with multiple phenomena types"
-      },
-      {
-        "id": "area-51",
-        "name": "Area 51",
-        "relationship": "related",
-        "description": "UFO-associated location"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
-    "geographic": {
-      "area": {
-        "value": 200,
-        "unit": "square miles",
-        "approximate": true
-      },
-      "boundaries": {
-        "description": "Roughly triangular area bounded by Abington (north), Freetown (southeast), and Rehoboth (southwest)",
-        "vertices": [
-          {
-            "location": "Abington, MA",
-            "coordinates": {
-              "latitude": 42.1048,
-              "longitude": -70.9453
-            }
-          },
-          {
-            "location": "Freetown, MA",
-            "coordinates": {
-              "latitude": 41.7665,
-              "longitude": -71.0328
-            }
-          },
-          {
-            "location": "Rehoboth, MA",
-            "coordinates": {
-              "latitude": 41.8434,
-              "longitude": -71.2495
-            }
-          }
-        ]
-      },
-      "notable_locations": [
-        {
-          "name": "Hockomock Swamp",
-          "description": "5,000-acre swamp, center of the Triangle. Wampanoag name means 'Place of Spirits'",
-          "significance": "Highest concentration of reports"
-        },
-        {
-          "name": "Freetown-Fall River State Forest",
-          "description": "Over 5,000 acres of forest land",
-          "significance": "Site of alleged cult activity, murders, and paranormal reports"
-        },
-        {
-          "name": "Profile Rock",
-          "description": "Natural rock formation with face-like profile",
-          "significance": "Wampanoag sacred site, associated with legends"
-        },
-        {
-          "name": "Anawan Rock",
-          "description": "Historic site of Native American leader's capture",
-          "significance": "Historical and cultural importance"
-        }
-      ]
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
-    "reported_phenomena": [
-      {
-        "type": "UFO sightings",
-        "description": "Numerous reports of unidentified flying objects and lights",
-        "frequency": "common",
-        "peak_period": "1970s"
-      },
-      {
-        "type": "Cryptid encounters",
-        "description": "Reports of Bigfoot, thunderbirds, giant snakes, and other creatures",
-        "frequency": "occasional",
-        "peak_period": "Various"
-      },
-      {
-        "type": "Ghost lights",
-        "description": "Mysterious lights in swamp and forest areas",
-        "frequency": "common",
-        "peak_period": "Ongoing"
-      },
-      {
-        "type": "Cattle mutilations",
-        "description": "Reports of livestock found dead with unusual characteristics",
-        "frequency": "rare",
-        "peak_period": "1970s-1980s"
-      },
-      {
-        "type": "Phantom vehicles",
-        "description": "Reports of phantom trucks, cars, and helicopters",
-        "frequency": "occasional",
-        "peak_period": "1970s-1980s"
-      },
-      {
-        "type": "Cult activity",
-        "description": "Alleged satanic cult activity and ritual sites",
-        "frequency": "disputed",
-        "peak_period": "1980s-1990s"
-      },
-      {
-        "type": "Poltergeist activity",
-        "description": "Reports of unexplained sounds and movements",
-        "frequency": "rare",
-        "peak_period": "Various"
-      }
-    ]
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
+    }
   },
-
   "distribution": {
     "range": {
-      "description": "Approximately 200 square miles in southeastern Massachusetts, USA",
-      "continents": ["North America"],
-      "countries": ["United States"],
-      "regions": ["Massachusetts", "Southeastern New England"]
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
+    "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Pre-colonial",
+        "date": "Unknown",
         "circa": true,
-        "source": "Wampanoag oral traditions regarding Hockomock Swamp"
-      },
-      "peak_activity_periods": [
-        {
-          "period": "1970s",
-          "description": "UFO wave and increased media attention following Coleman's coining of the term"
-        },
-        {
-          "period": "1980s-1990s",
-          "description": "Alleged cult activity and additional phenomena reports"
-        }
-      ],
-      "term_coined": {
-        "date": "1970s",
-        "by": "Loren Coleman",
-        "context": "Cryptozoologist documenting paranormal reports in the region"
+        "source": "Traditional folklore"
       }
     }
   },
-
   "history": {
     "origins": {
-      "cultural_roots": "The area has been considered spiritually significant by the Wampanoag people for centuries. Hockomock Swamp's name ('Place of Spirits') predates European contact. The region was also the site of King Philip's War (1675-1678) and other colonial conflicts.",
-      "earliest_accounts": "Wampanoag oral traditions regarding spirits and sacred sites",
-      "folklore_connections": "Native American sacred land beliefs, colonial-era ghost stories, modern UFO and cryptid lore"
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
     },
-    "timeline": [
-      {
-        "date": "Pre-colonial",
-        "event": "Wampanoag spiritual traditions",
-        "significance": "Area recognized as spiritually significant, 'Place of Spirits'",
-        "source": "Oral traditions"
-      },
-      {
-        "date": "1675-1678",
-        "event": "King Philip's War",
-        "significance": "Violent colonial conflict in the region, numerous deaths",
-        "source": "Historical records"
-      },
-      {
-        "date": "1970s",
-        "event": "UFO wave",
-        "significance": "Increase in UFO sightings, phantom helicopter reports",
-        "source": "Witness reports, local news"
-      },
-      {
-        "date": "1970s",
-        "event": "Loren Coleman coins 'Bridgewater Triangle'",
-        "significance": "Term popularized, bringing attention to regional phenomena",
-        "source": "Coleman's writings"
-      },
-      {
-        "date": "1980s",
-        "event": "Cattle mutilation reports",
-        "significance": "Mysterious livestock deaths reported",
-        "source": "Local reports"
-      },
-      {
-        "date": "2013",
-        "event": "Documentary 'The Bridgewater Triangle'",
-        "significance": "Renewed public interest",
-        "source": "Film by Aaron Cadieux and Manny Famolare"
-      }
-    ],
-    "modern_era": "The Bridgewater Triangle continues to attract paranormal researchers and tourists. Christopher Balzano and others have conducted extensive investigations. The area remains active with ongoing reports of various phenomena."
+    "timeline": []
   },
-
-  "incidents": {
-    "notable": [
-      {
-        "name": "1970s UFO wave",
-        "date": {
-          "value": "1970s",
-          "precision": "decade"
-        },
-        "description": "Multiple witnesses reported seeing UFOs and mysterious lights over Hockomock Swamp and surrounding areas. Phantom helicopters with no markings were also reported.",
-        "credibility": {
-          "rating": "low",
-          "factors": ["Multiple witnesses", "No physical evidence", "Period of high UFO interest nationally"],
-          "notes": "Coincided with broader UFO wave in 1970s America"
-        }
-      },
-      {
-        "name": "Bigfoot sightings",
-        "date": {
-          "value": "Various",
-          "precision": "ongoing"
-        },
-        "description": "Reports of large, ape-like creatures in the forests of the Triangle",
-        "credibility": {
-          "rating": "low",
-          "factors": ["Anecdotal reports", "No physical evidence"],
-          "notes": "Similar to Bigfoot reports throughout North America"
-        }
-      },
-      {
-        "name": "Freetown State Forest incidents",
-        "date": {
-          "value": "1980s-1990s",
-          "precision": "decades"
-        },
-        "description": "Reports of cult activity, ritual sites, and criminal activity in the forest",
-        "credibility": {
-          "rating": "mixed",
-          "factors": ["Some confirmed criminal activity", "Cult claims largely unverified"],
-          "notes": "Area did experience some documented crimes, but satanic cult claims remain disputed"
-        }
-      }
-    ]
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
   },
-
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
   "theories": {
-    "paranormal": [
-      {
-        "name": "Paranormal vortex",
-        "description": "Theory that the Triangle is a 'window area' or vortex where barriers between dimensions are thin",
-        "proponents": ["Some paranormal researchers"],
-        "evidence_cited": ["Concentration of diverse phenomena", "Historical spiritual significance"]
-      },
-      {
-        "name": "Sacred land energy",
-        "description": "Native American sacred sites create unique energy fields",
-        "proponents": ["New Age researchers"],
-        "evidence_cited": ["Wampanoag traditions", "Geographic concentration of phenomena"]
-      }
-    ],
-    "scientific": [
-      {
-        "name": "Geological and environmental factors",
-        "description": "Natural phenomena (swamp gas, geological features) create unusual lights and sounds",
-        "proponents": ["Skeptical researchers"],
-        "evidence_cited": ["Swamp methane can create lights", "Unusual acoustics in swamp environment"]
-      }
-    ],
-    "skeptical": [
-      {
-        "name": "Confirmation bias",
-        "description": "Once the area was labeled as paranormal, people began attributing normal events to the 'Triangle'",
-        "proponents": ["Skeptics"],
-        "evidence_cited": ["Similar phenomena reported in many rural areas", "No unusual phenomena when scientifically examined"]
-      },
-      {
-        "name": "Media amplification",
-        "description": "Local legends and media attention created self-fulfilling prophecy",
-        "proponents": ["Sociologists, folklorists"],
-        "evidence_cited": ["Reports increased after Coleman coined the term", "Similar to other 'mystery spot' tourism"]
-      }
-    ]
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
   },
-
   "cultural": {
-    "indigenous": {
-      "cultures": ["Wampanoag"],
-      "significance": "Hockomock Swamp is considered spiritually significant, the 'Place of Spirits'",
-      "sensitivity_note": "This is sacred land to the Wampanoag people. Respect should be shown to their traditions and beliefs.",
-      "respect_guidelines": "Recognize Indigenous spiritual traditions as distinct from modern paranormal claims"
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
     "popular_culture": {
-      "film_tv": [
-        "The Bridgewater Triangle (2013 documentary)",
-        "Various paranormal TV show episodes"
-      ],
-      "books": [
-        "Loren Coleman's writings on the Triangle",
-        "Christopher Balzano's investigations"
-      ],
-      "other": [
-        "Paranormal tourism",
-        "Local legend tours"
-      ]
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
   },
-
   "research": {
-    "researchers": [
-      {
-        "name": "Loren Coleman",
-        "affiliation": "Cryptozoologist",
-        "contribution": "Coined the term 'Bridgewater Triangle' in the 1970s",
-        "period": "1970s-present"
-      },
-      {
-        "name": "Christopher Balzano",
-        "affiliation": "Paranormal researcher",
-        "contribution": "Extensive investigations and documentation of Triangle phenomena",
-        "period": "2000s-present"
-      }
-    ],
-    "investigations": "Ongoing amateur and professional paranormal investigations. No scientific studies have confirmed anomalous phenomena."
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
   },
-
-  "sources": [
-    {
-      "id": "coleman-triangle",
-      "type": "articles",
-      "title": "Various writings on the Bridgewater Triangle",
-      "authors": ["Loren Coleman"],
-      "date": "1970s-present"
-    },
-    {
-      "id": "balzano-investigations",
-      "type": "book/website",
-      "title": "Bridgewater Triangle investigations",
-      "authors": ["Christopher Balzano"],
-      "date": "2000s-present"
-    },
-    {
-      "id": "triangle-documentary",
-      "type": "documentary",
-      "title": "The Bridgewater Triangle",
-      "directors": ["Aaron Cadieux", "Manny Famolare"],
-      "date": "2013"
-    }
-  ]
+  "sources": []
 }
