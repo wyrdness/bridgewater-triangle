@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/bridgewater-triangle",
     "maintainers": [
       {
@@ -16,111 +16,257 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "bridgewater-triangle",
     "name": "Bridgewater Triangle",
-    "aliases": [],
+    "aliases": [
+      { "name": "Hockomock area", "region": "Southeastern Massachusetts", "meaning": "Refers to the swamp at the heart of the triangle" }
+    ],
     "category": "LOCATION",
-    "subcategory": "Paranormal Hotspot",
+    "subcategory": "Paranormal hotspot",
     "tags": [
-      "folklore",
-      "mythology"
+      "paranormal-hotspot",
+      "massachusetts",
+      "ufo",
+      "cryptid",
+      "thunderbird",
+      "hockomock-swamp",
+      "loren-coleman",
+      "new-england"
     ],
     "status": "documented",
     "description": {
-      "summary": "The Bridgewater Triangle is an area of approximately 200 square miles in southeastern Massachusetts, bounded roughly by the towns of Abington, Freetown, and Rehoboth.",
-      "full": "The Bridgewater Triangle is an area of approximately 200 square miles in southeastern Massachusetts, bounded roughly by the towns of Abington, Freetown, and Rehoboth. Coined by cryptozoologist Loren Coleman in the 1970s, this region has been the site of numerous reports of paranormal activity. Reported phenomena include UFO sightings, cryptid encounters (Bigfoot, thunderbirds, giant snakes), mysterious lights, cattle mutilations, phantom vehicles (trucks and helicopters), and alleged cult activity. The area encompasses Hockomock Swamp—known to the Wampanoag people as the \\\"Place of Spirits\\\"—Freetown-Fall River State Forest, and various sites connected to Native American history and colonial conflicts including King Philip's War. Theories to explain the concentration of reports range from paranormal vortexes and sacred land energies to more mundane explanations like confirmation bias, media amplification, and misidentification of natural phenomena."
+      "summary": "The Bridgewater Triangle is a roughly 200-square-mile (520 km²) area of southeastern Massachusetts, designated by cryptozoologist Loren Coleman in the 1970s, where unusually frequent reports of UFOs, cryptids, ghost lights, and other paranormal phenomena cluster around the Hockomock Swamp.",
+      "full": "The Bridgewater Triangle is an approximately 200-square-mile (520 km²) area of southeastern Massachusetts, named by cryptozoologist Loren Coleman in the 1970s and described in his book 'Mysterious America' (1983). The triangle is centered on the Hockomock Swamp — a 16,950-acre (6,860-ha) wetland whose name derives from an Algonquian term commonly translated as 'place where spirits dwell' and which colonial-era settlers nicknamed 'Devil's Swamp'. The region encompasses Freetown-Fall River State Forest, Profile Rock, Anawan Rock, and several towns associated with King Philip's War (1675–1678) and Wampanoag history. Reports clustered in the area span an unusually broad range of paranormal categories: UFOs (described as silent triangular craft, balls of light, and structured objects), Bigfoot-like cryptids, giant snakes, thunderbird-style giant flying creatures with wingspans of up to 12 feet, ghost lights, poltergeist activity, animal mutilations attributed to alleged cult activity, and apparitions including 'Pukwudgie' figures from Wampanoag tradition. Researchers such as Coleman frame the triangle as a paranormal 'window area'; skeptics argue the cluster reflects population density, media amplification, and the canonical effect of naming a region a paranormal hotspot, which itself increases reported sightings."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Coined by cryptozoologist Loren Coleman in the 1970s; modeled after the Bermuda Triangle naming convention. The name references the towns of Bridgewater, West Bridgewater, and East Bridgewater near the centre of the area.",
+      "meaning": "A roughly triangular area defined by the towns of Abington, Freetown, and Rehoboth (per Coleman's later definition).",
+      "first_use": "Documented in Coleman's writings from the 1970s; canonical print appearance in 'Mysterious America' (1983)."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "LOCATION",
-      "type": "Paranormal Hotspot",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Paranormal hotspot",
+      "subtype": "Multi-phenomenon 'window area'",
+      "variant": "New England"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "skinwalker-ranch", "name": "Skinwalker Ranch", "relationship": "similar", "description": "Utah locale described as a multi-phenomenon paranormal hotspot" },
+      { "id": "bermuda-triangle", "name": "Bermuda Triangle", "relationship": "similar", "description": "Originating template for triangular 'mystery zone' naming" },
+      { "id": "pine-barrens", "name": "Pine Barrens (New Jersey)", "relationship": "similar", "description": "Another large Northeast US wilderness associated with cryptid and paranormal lore" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Hockomock Swamp", "description": "16,950-acre wetland at the centre of the triangle; largest freshwater swamp in Massachusetts", "frequency": "always" },
+        { "feature": "Freetown-Fall River State Forest", "description": "Approximately 5,500-acre forested state-park complex within the triangle", "frequency": "always" },
+        { "feature": "Profile Rock and Anawan Rock", "description": "Geological features tied to Wampanoag historical figures (Massasoit, Anawan)", "frequency": "always" }
+      ],
+      "morphology": "A glacially-formed mosaic of hardwood swamp, kettle ponds, sandy outwash, and lowland forest in the southeastern Massachusetts coastal plain."
     },
     "abilities": [],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "variable",
+      "social_structure": "variable",
+      "habitat_preference": ["freshwater swamp", "mixed hardwood forest", "kettle ponds", "rural-suburban interface"],
+      "patterns": [
+        "Reported phenomena cluster in and around Hockomock Swamp",
+        "Sightings span UFOs, cryptids, ghost lights, and animal mutilations",
+        "No single phenomenon dominates the case record"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "An approximately 200-square-mile region of southeastern Massachusetts in Bristol, Plymouth, and Norfolk counties, including the towns of Abington, Bridgewater, East Bridgewater, West Bridgewater, Brockton, Easton, Freetown, Mansfield, Norton, Raynham, Rehoboth, Seekonk, and Taunton (per Coleman's mapping).",
+      "continents": ["North America"],
+      "countries": ["United States"],
+      "regions": ["Massachusetts", "Bristol County", "Plymouth County", "New England"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Hockomock Swamp",
+        "location": {
+          "description": "Hockomock Swamp Wildlife Management Area",
+          "country": "United States",
+          "region": "Massachusetts",
+          "coordinates": { "latitude": 41.9667, "longitude": -71.0500 }
+        },
+        "peak_period": "1970s–present",
+        "notes": "Centre of the triangle; Wampanoag 'place where spirits dwell'."
+      },
+      {
+        "name": "Freetown-Fall River State Forest",
+        "location": {
+          "description": "State forest spanning Freetown and Fall River",
+          "country": "United States",
+          "region": "Massachusetts",
+          "coordinates": { "latitude": 41.7700, "longitude": -71.0500 }
+        },
+        "peak_period": "1970s–present",
+        "notes": "Repeated reports of cryptid encounters, alleged cult activity, and unsolved crimes."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1675",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Colonial-era references to the Hockomock as 'Devil's Swamp' during King Philip's War"
+      },
+      "peak_activity_periods": [
+        { "period": "1970s–1990s", "description": "Modern flap of UFO and cryptid reports following Coleman's naming of the area" },
+        { "period": "2000s–present", "description": "Sustained interest reinforced by documentary and television coverage" }
+      ],
+      "seasonal_patterns": "No strong documented seasonal pattern; reports are distributed across the year."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Wampanoag homeland; the Hockomock Swamp held sacred and strategic significance during King Philip's War (1675–1678), when Wampanoag forces under Metacomet (King Philip) and Anawan used the swamp as a refuge.",
+      "earliest_accounts": "Colonial-era references to the swamp as 'Devil's Swamp'; modern paranormal framing dates to the 1970s.",
+      "folklore_connections": "Connected to Wampanoag traditions of the Pukwudgie (small forest beings) and to early American 'haunted swamp' narratives."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1675", "event": "Hockomock Swamp serves as a Wampanoag stronghold during King Philip's War", "significance": "Establishes the area's reputation as a place of conflict and 'spirits'", "source": "Colonial-era New England histories" },
+      { "date": "1970", "event": "Loren Coleman begins cataloguing southeastern Massachusetts paranormal reports under the 'Bridgewater Triangle' label", "significance": "Origin of the modern phenomenon", "source": "Coleman, L. (1983), Mysterious America" },
+      { "date": "1983", "event": "Coleman publishes 'Mysterious America', formally introducing the Bridgewater Triangle to the public", "significance": "Canonical print introduction", "source": "Coleman, L. (1983)" },
+      { "date": "2013", "event": "Documentary 'The Bridgewater Triangle' is released, directed by Aaron Cadieux and Manny Famolare", "significance": "Major modern audiovisual treatment of the area", "source": "Big Operations Productions" }
+    ],
+    "modern_era": "The Bridgewater Triangle remains an active focus of regional paranormal investigation, ghost-tour tourism, and television documentary work. Mainstream historians and folklorists treat the 'triangle' designation as a cultural construct that aggregates an unusually diverse but explainable mix of phenomena (rural Northeast UFO reports, misidentified wildlife, urban legends connected to King Philip's War sites)."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "1675", "latest": "2026" }
     },
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "bridgewater-evidence-coleman-1983",
+        "type": "book",
+        "name": "Mysterious America",
+        "date": "1983",
+        "description": "Loren Coleman's foundational treatment of US paranormal hotspots, including the chapter establishing the Bridgewater Triangle.",
+        "status": "verified",
+        "analysis": "Defines the canonical boundaries and case list for the triangle.",
+        "source": "Coleman, L. (1983)"
+      },
+      {
+        "id": "bridgewater-evidence-doc-2013",
+        "type": "documentary",
+        "name": "The Bridgewater Triangle",
+        "date": "2013",
+        "description": "Feature documentary by Aaron Cadieux and Manny Famolare collecting interviews and case material from the area.",
+        "status": "verified",
+        "analysis": "Most-watched audiovisual treatment of the topic; widely cited in subsequent television coverage.",
+        "source": "Big Operations Productions (2013)"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "'Window area' / paranormal vortex",
+        "description": "The triangle is a geographic 'window' where paranormal phenomena cluster, possibly tied to ley lines, sacred geography, or natural 'energy' features of the swamp.",
+        "proponents": ["Loren Coleman", "John A. Keel (general window-area theory)"],
+        "evidence_cited": ["Diversity of phenomena reported in a small area", "Repeat reports at specific sites within the triangle", "Indigenous traditions associating the swamp with spirits"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Aggregation and naming effect",
+        "description": "The 'triangle' is the product of selecting a region around the densest collection of stories Coleman had collected; once named, the label attracts new reports through expectation and media coverage.",
+        "proponents": ["Benjamin Radford", "Center for Inquiry commentary"],
+        "evidence_cited": ["Large population in the area", "Disproportionate media coverage following the 2013 documentary", "Comparable density of paranormal reports in unnamed neighbouring areas"]
+      },
+      {
+        "name": "Misidentification and mundane explanations",
+        "description": "Most individual reports — bright triangular UFOs, big black 'cats', large birds — admit conventional explanations (military aircraft, bears, great blue herons, large owls).",
+        "proponents": ["Skeptical Inquirer contributors"],
+        "evidence_cited": ["Northeast US wildlife inventory", "Local military and civilian air traffic"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Wampanoag 'Hockomock' as a place of spirits",
+        "Pukwudgie (small forest being) tradition",
+        "Colonial 'Devil's Swamp' nickname"
+      ],
+      "stories": [
+        "Cryptid encounters in the Hockomock Swamp",
+        "Cult-activity allegations in Freetown-Fall River State Forest",
+        "Ghost-light reports along Route 138"
+      ],
+      "beliefs": "Local lore emphasizes the swamp as a liminal, dangerous place where ordinary rules do not fully apply; this framing predates and shapes modern paranormal claims."
+    },
+    "indigenous": {
+      "cultures": ["Wampanoag", "Massachusett", "Pokanoket"],
+      "significance": "The Hockomock area is part of Wampanoag ancestral homeland and has substantial historical importance; conflating it with cryptid lore risks erasing that heritage.",
+      "sensitivity_note": "Pukwudgie traditions belong to the Wampanoag and should not be reduced to cryptozoological framings.",
+      "respect_guidelines": "Foreground Wampanoag voices and sources when discussing Hockomock; seek tribal cultural authorities for any on-site investigation."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Mysterious America — Loren Coleman (1983, expanded editions)",
+        "The Bridgewater Triangle — Christopher Balzano (2008)"
+      ],
+      "film_tv": [
+        "The Bridgewater Triangle (Big Operations Productions documentary, 2013)",
+        "Coverage on 'Monsters and Mysteries in America' (Destination America)",
+        "Coverage on 'Beyond Belief: Fact or Fiction'"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Local ghost tours and seasonal Halloween events",
+        "Regional newspaper coverage (Boston Globe, Brockton Enterprise)"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Loren Coleman", "affiliation": "International Cryptozoology Museum", "contribution": "Coined the term 'Bridgewater Triangle' and assembled its canonical case list", "period": "1970s–present" },
+      { "name": "Christopher Balzano", "affiliation": "Independent paranormal researcher", "contribution": "Book-length treatment of the triangle (2008)", "period": "2000s–present" },
+      { "name": "Aaron Cadieux", "affiliation": "Big Operations Productions", "contribution": "Co-director of 'The Bridgewater Triangle' (2013) documentary", "period": "2010s" }
+    ],
+    "organizations": [
+      { "name": "International Cryptozoology Museum", "url": "https://cryptozoologymuseum.com/", "focus": "Cryptozoological case files including Bridgewater Triangle reports" }
+    ],
+    "ongoing_studies": "Continuing collection of contemporary reports by amateur paranormal groups; intermittent television and podcast coverage; folklore-studies analysis of the 'window area' framing."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-bridgewater-triangle", "type": "website", "title": "Bridgewater Triangle", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Bridgewater_Triangle", "accessed": "2026-05-07" },
+    { "id": "coleman-1983", "type": "book", "title": "Mysterious America: The Ultimate Guide to the Nation's Weirdest Wonders, Strangest Spots, and Creepiest Creatures", "authors": ["Loren Coleman"], "publication": "Faber & Faber (later Paraview)", "date": "1983", "isbn": "978-1416527367" },
+    { "id": "balzano-2008", "type": "book", "title": "Dark Woods: Cults, Crime and the Paranormal in the Freetown State Forest, Massachusetts", "authors": ["Christopher Balzano"], "publication": "Schiffer Publishing", "date": "2008", "isbn": "978-0764329470" },
+    { "id": "doc-2013", "type": "documentary", "title": "The Bridgewater Triangle", "authors": ["Aaron Cadieux", "Manny Famolare"], "publication": "Big Operations Productions", "date": "2013" }
+  ]
 }
